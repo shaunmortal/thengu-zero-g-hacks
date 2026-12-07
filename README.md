@@ -1,8 +1,9 @@
 <h1 align="center">THENGU</h1>
 <p align="center"><b>A fully 3D-printed climbing collar that grips harder the heavier the load.</b><br>
 Zero-G Hacks 2026 · theme: <b>Defying Gravity</b> · <i>Thengu</i> (തെങ്ങ്) is Malayalam for the coconut palm</p>
+<p align="center"><img src="images/india_flag.png" height="28" alt="Flag of India">&nbsp; <b>Made in India 🇮🇳</b>, for the coconut climbers of Kerala</p>
 
-<p align="center"><img alt="3D printed: 100%" src="https://img.shields.io/badge/3D%20printed-100%25-f0861a?style=for-the-badge"> <img alt="screws glue tape: 0" src="https://img.shields.io/badge/screws%20glue%20tape-0-222222?style=for-the-badge"> <img alt="supports: none" src="https://img.shields.io/badge/supports-none-2e7d32?style=for-the-badge"> <img alt="CAD: CadQuery 2.8" src="https://img.shields.io/badge/CAD-CadQuery%202.8-1565c0?style=for-the-badge"> <img alt="slicer: PrusaSlicer 2.9.7" src="https://img.shields.io/badge/slicer-PrusaSlicer%202.9.7-fa6831?style=for-the-badge"> <img alt="FEA: gmsh + scikit-fem" src="https://img.shields.io/badge/FEA-gmsh%20%2B%20scikit--fem-6a1b9a?style=for-the-badge"></p>
+<p align="center"><img alt="Made in: India" src="https://img.shields.io/badge/made%20in-India-FF9933?style=for-the-badge&labelColor=138808"> <img alt="3D printed: 100%" src="https://img.shields.io/badge/3D%20printed-100%25-f0861a?style=for-the-badge"> <img alt="screws glue tape: 0" src="https://img.shields.io/badge/screws%20glue%20tape-0-222222?style=for-the-badge"> <img alt="supports: none" src="https://img.shields.io/badge/supports-none-2e7d32?style=for-the-badge"> <img alt="CAD: CadQuery 2.8" src="https://img.shields.io/badge/CAD-CadQuery%202.8-1565c0?style=for-the-badge"> <img alt="slicer: PrusaSlicer 2.9.7" src="https://img.shields.io/badge/slicer-PrusaSlicer%202.9.7-fa6831?style=for-the-badge"> <img alt="FEA: gmsh + scikit-fem" src="https://img.shields.io/badge/FEA-gmsh%20%2B%20scikit--fem-6a1b9a?style=for-the-badge"></p>
 
 <p align="center"><img src="images/01_hero.png" width="88%" alt="THENGU holding 1 kg on a printed pole"></p>
 
