@@ -1,0 +1,10 @@
+cadquery==2.8.0
+trimesh
+numpy
+matplotlib
+networkx
+lxml
+gmsh
+scikit-fem
+meshio
+pillow
