@@ -16,6 +16,11 @@ Zero-G Hacks 2026 · theme: <b>Defying Gravity</b> · <i>Thengu</i> (തെങ�
 
 <p align="center"><a href="https://youtu.be/_XuIQaErB4I"><img src="images/00_youtube_thumbnail.png" width="70%" alt="Watch the THENGU demo on YouTube"></a><br><sub><b>▶ Click to watch the 28 s demo on YouTube</b></sub></p>
 
+<p align="center"><img src="images/00_at_a_glance.png" width="100%" alt="THENGU at a glance"></p>
+
+### Rotate it in 3D (GitHub renders STL in the browser)
+[Collar half A (arm)](out/collar_A.stl) · [Collar half B (fall-arrest pawl)](out/collar_B.stl) · [Load hook](out/load_hook.stl) · [Foot stirrup](out/foot_stirrup.stl) · [Hand grip](out/hand_grip.stl) · [Demo trunk](out/trunk.stl)
+
 ### At a glance
 
 | | |
