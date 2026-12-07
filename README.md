@@ -67,7 +67,7 @@ Zero-G Hacks 2026 · theme: <b>Defying Gravity</b> · <i>Thengu</i> (തെങ�
 ## Inspiration
 Coconuts in Kerala have to be harvested roughly every 45 days, and the state needs at least 50,000 climbers to do it. Climbers are in short supply. Those who climb do it barefoot, and the job is dangerous: in a 2012 study of 240 climbers, eight had fallen, and four of those falls were fatal or left the climber severely disabled. Steel climbing devices exist (an award-winning one was invented by a Kerala farmer), but they are heavy, welded, and need nuts and bolts.
 
-We asked a simple question: **can the gripping part be printed in one go, with no hardware at all, and still be safe because of physics rather than clamping force?**
+We asked a simple question: **can the gripping part be printed in one go, with no hardware at all, and still be safe because of physics rather than clamping force?** This entry answers that at model scale: a 1:6 palm demo plus a version that works today on standard 50 mm pipe. It is not a finished climbing device.
 
 ## What it does
 THENGU is a two-piece printed collar that wraps around a trunk.
@@ -96,7 +96,7 @@ The demo model is 1:6 scale: a 50 mm "trunk" with sawtooth leaf-scar rings, two 
 ![Climbing set-up: hand grip on the upper collar, foot stirrup on the lower](images/13_climbing_kit.png)
 ![Everything in the kit, laid out as printed](images/14_kit_flatlay.png)
 
-Real coconut-climbing aids use one loop for the feet and one for the hands, so THENGU ships as a kit. Every accessory uses the same T-bar-and-slot interface as the load hook, so they swap without tools.
+Real coconut-climbing aids use one loop for the feet and one for the hands, so THENGU ships as a kit. **This kit is a 1:6 demonstration of the climbing method, not a person-rated device.** A human-scale version would need full-size parts, a tougher material (PETG or nylon), and sandbag testing before anyone climbs on it. At pipe scale (40–75 mm) the hook, grip and stirrup are useful as they are. Every accessory uses the same T-bar-and-slot interface as the load hook, so they swap without tools.
 
 | part | qty | what it does | check (at 20 N) |
 |---|---|---|---|
