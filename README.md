@@ -14,6 +14,8 @@ Zero-G Hacks 2026 · theme: <b>Defying Gravity</b> · <i>Thengu</i> (തെങ�
 </tr>
 </table>
 
+<p align="center"><a href="https://youtu.be/_XuIQaErB4I"><img src="images/00_youtube_thumbnail.png" width="70%" alt="Watch the THENGU demo on YouTube"></a><br><sub><b>▶ Click to watch the 28 s demo on YouTube</b></sub></p>
+
 ### At a glance
 
 | | |
@@ -25,7 +27,7 @@ Zero-G Hacks 2026 · theme: <b>Defying Gravity</b> · <i>Thengu</i> (തെങ�
 | 📏 **Sizes** | one parameter → standard **40 / 50 / 63 / 75 mm** PVC pipe, all re-checked |
 | 🧗 **Kit** | 2 collars + foot stirrup + hand grip + load hook, tool-free T-bar slot |
 
-**▶ [Watch the 28 s demo video](video/THENGU_demo.mp4)** · **[STEP / STL files](out/)** · **[PrusaSlicer project (.3mf)](slicer/THENGU_plate2_collars.3mf)** · **[How it locks](#how-it-works-the-load-cancels-out)** · **[FEA](#structural-check-fea)**
+**▶ [Watch the 28 s demo on YouTube](https://youtu.be/_XuIQaErB4I)** · **[STEP / STL files](out/)** · **[PrusaSlicer project (.3mf)](slicer/THENGU_plate2_collars.3mf)** · **[How it locks](#how-it-works-the-load-cancels-out)** · **[FEA](#structural-check-fea)**
 
 ### Gallery
 
@@ -220,7 +222,7 @@ The `.3mf` project files include the full print settings.
 | `out/foot_stirrup.step/.stl`, `out/hand_grip.step/.stl` | climbing-kit accessories |
 | `out/THENGU_assembly.step` | assembled model, collars at the jam angle |
 | `slicer/THENGU_plate2_collars.3mf`, `slicer/THENGU_plate1_trunk_hook.3mf` | PrusaSlicer projects with settings |
-| `video/THENGU_demo.mp4` | ~28 s walkthrough: lock, climb, pawl slip-and-catch, kit and real-world use |
+| `video/THENGU_demo.mp4` ([YouTube](https://youtu.be/_XuIQaErB4I)) | ~28 s walkthrough: lock, climb, pawl slip-and-catch, kit and real-world use |
 | `model.py` | parametric CAD + physics checks (`python model.py`) |
 | `fea.py` | FEA of collar half A (gmsh + scikit-fem), two mesh sizes |
 | `sizes.py`, `out/sizes/` | size family for 40/50/63/75 mm pipe, every size re-checked |
