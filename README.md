@@ -191,7 +191,10 @@ The first FEA run also caught a real defect: the arm's outline met the ring in a
 ![CAD timeline](images/07_cad_timeline.png)
 
 ## Slicer readiness (PrusaSlicer 2.9.7)
-![Slicer proof](images/06_slicer_proof.png)
+![Real PrusaSlicer 2.9.7 screenshot: collars sliced, 59.45 g, 4h14m, no supports](images/06b_prusaslicer_screenshot.png)
+*Real PrusaSlicer 2.9.7 screenshot of `slicer/THENGU_plate2_collars.3mf`: 0.2 mm PLA, 20% infill, supports: none, 59.45 g, 4 h 14 min.*
+
+![Slicer proof: toolpaths and settings](images/06_slicer_proof.png)
 
 | Plate | contents | filament | time |
 |---|---|---|---|
